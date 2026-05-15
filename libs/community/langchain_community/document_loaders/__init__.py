@@ -466,6 +466,9 @@ if TYPE_CHECKING:
     from langchain_community.document_loaders.text import (
         TextLoader,
     )
+    from langchain_community.document_loaders.thecrawler import (
+        TheCrawlerLoader,
+    )
     from langchain_community.document_loaders.tidb import (
         TiDBLoader,
     )
@@ -696,6 +699,7 @@ _module_lookup = {
     "TencentCOSFileLoader": "langchain_community.document_loaders.tencent_cos_file",
     "TensorflowDatasetLoader": "langchain_community.document_loaders.tensorflow_datasets",  # noqa: E501
     "TextLoader": "langchain_community.document_loaders.text",
+    "TheCrawlerLoader": "langchain_community.document_loaders.thecrawler",
     "TiDBLoader": "langchain_community.document_loaders.tidb",
     "ToMarkdownLoader": "langchain_community.document_loaders.tomarkdown",
     "TomlLoader": "langchain_community.document_loaders.toml",
@@ -904,6 +908,7 @@ __all__ = [
     "TencentCOSFileLoader",
     "TensorflowDatasetLoader",
     "TextLoader",
+    "TheCrawlerLoader",
     "TiDBLoader",
     "ToMarkdownLoader",
     "TomlLoader",

@@ -164,6 +164,7 @@ EXPECTED_ALL = [
     "TencentCOSDirectoryLoader",
     "TencentCOSFileLoader",
     "TextLoader",
+    "TheCrawlerLoader",
     "TiDBLoader",
     "ToMarkdownLoader",
     "TomlLoader",
